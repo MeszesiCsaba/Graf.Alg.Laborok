@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GrafL3/GrafL3.vcxproj" Id="0348144d-5f7e-48b2-97d4-8f8afb432a56" />
+</Solution>

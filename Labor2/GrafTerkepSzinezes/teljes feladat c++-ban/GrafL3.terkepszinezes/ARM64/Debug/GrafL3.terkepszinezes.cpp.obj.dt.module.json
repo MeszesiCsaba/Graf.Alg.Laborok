@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "ARM64\\Debug\\GrafL3.terkepszinezes.obj",
+            "outputs": [
+                "ARM64\\Debug\\GrafL3.terkepszinezes.cpp.obj.dt.module.json",
+                "ARM64\\Debug\\GrafL3.terkepszinezes.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
